@@ -1,0 +1,5 @@
+*
+!.gitignore
+!/screenshots/
+!/screenshots/**
+!README.md
